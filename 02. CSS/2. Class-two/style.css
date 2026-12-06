@@ -1,0 +1,61 @@
+/* .item{
+    color: red;
+} */
+
+
+/* ul>li>h1>a {
+    color: red;
+} */
+
+/* no: 01  */
+/* #main{
+    color: aqua;
+} */
+
+/* no: 02 */
+/* .heading {
+    color: yellow;
+} */
+
+/* no: 03*/
+/* h1{
+    color: red !important;
+} */
+
+/* no: 04 */
+/* *{
+    color: green;
+} */
+
+/* h1{
+    color: red;
+} */
+
+/* .heading{
+    color: blue;
+} */
+
+/* #main{
+    color: purple;
+} */
+
+/* Important */
+/* ID */
+/* CLASS */
+/* type */
+/* universal */
+
+h1{
+    /* color: rgb(157, 157, 64); */
+    /* color: #758bfd; */
+    color: yellow;
+    background-color: black;
+}
+/* h1{
+    color: #123456;
+} */
+
+/* body{
+    background-color: yellow;
+} */
+
