@@ -1,0 +1,40 @@
+@font-face {
+    font-family: 'hello';
+    src: url('assets/fonts/GaMaamli-Regular.ttf');
+}
+
+
+.heading {
+    font-family: 'Courier New', Courier, monospace;
+    text-transform: uppercase;
+    background-color: aquamarine;
+
+}
+
+h3 {
+    font-family: 'hello';
+    /* font-size: 240px; */
+    text-decoration: underline;
+    text-align: right;
+}
+
+p {
+    font-family: sans-serif;
+    font-weight: bolder;
+    font-style: italic;
+    text-transform: capitalize;
+    line-height: 25px;
+    /* letter-spacing: 2px; */
+    word-spacing: 10px;
+}
+
+
+a {
+    text-decoration: none;
+    text-align: center !important;
+    background-color: red;
+}
+
+.para{
+    text-indent: 50px;
+}
