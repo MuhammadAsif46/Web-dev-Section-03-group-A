@@ -1,0 +1,51 @@
+/* .heading {
+    color: black;
+}
+
+.heading:hover {
+    text-shadow: 2px 2px 4px red;
+}
+
+p::first-letter {
+    color: blue;
+    font-size: 30px;
+}
+
+p::first-line {
+    color: orange;
+}
+
+/* a {
+    color: green;
+}
+
+a:link {
+    text-decoration: none;
+} */
+
+/* a:visited {
+    color: yellow;
+}
+
+a:active{
+    color: purple;
+} */
+
+
+/* input:focus{
+    background-color: red;
+}  */
+
+/* .box{
+    width: 800px;
+    height: 400px;
+    background-color: aqua;
+} */
+.para{
+    max-width: 500px;
+    max-height: 180px;
+    background-color: pink;
+    font-size: 30px;
+    overflow: auto;
+}
+
